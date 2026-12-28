@@ -1,0 +1,9 @@
+
+[wokwi]
+version = 1
+firmware = "build/RemoteDeviceControl.ino.bin"
+elf = "build/RemoteDeviceControl.ino.elf"
+
+[[net.forward]]
+from = "localhost:8180"
+to = "target:80"
